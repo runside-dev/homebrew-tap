@@ -1,0 +1,11 @@
+cask "runside" do
+  version "{{VERSION}}"
+  sha256 "{{SHA256}}"
+
+  url "https://github.com/runside-dev/runside/releases/download/v#{version}/Runside_#{version}_universal.dmg"
+  name "Runside"
+  desc "Keep an eye on your computers from anywhere—no terminal, no SSH"
+  homepage "https://runside.dev"
+
+  app "Runside.app"
+end
